@@ -1,0 +1,9 @@
+Finance.java imports two classes from a package named "Industry":
+
+    import Industry.Expenses;
+    import Industry.AvailAmount;
+
+Those two files (Industry/Expenses.java and Industry/AvailAmount.java) were not in the
+recorded lab transcript, so they are not included here. Add them in a folder named
+"Industry" next to Finance.java (each file starting with "package Industry;") and the
+program will compile.

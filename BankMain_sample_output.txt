@@ -1,0 +1,135 @@
+Enter no. of accounts: 2
+
+Enter details for Account 1:
+ACC NO: 123
+NAME: Ram
+BALANCE: 5000
+
+Enter details for Account 2:
+ACC NO: 456
+NAME: Ragu
+BALANCE: 7000
+
+1. Display all
+2. Search by account number
+3. Deposit
+4. Withdraw
+5. Exit
+Enter your choice: 1
+Total accounts: 2
+ACC NO: 123 | NAME: Ram | BALANCE: 5000.0
+ACC NO: 456 | NAME: Ragu | BALANCE: 7000.0
+
+1. Display all
+2. Search by account number
+3. Deposit
+4. Withdraw
+5. Exit
+Enter your choice: 2
+Target accno: 123
+ACC NO: 123 | NAME: Ram | BALANCE: 5000.0
+
+1. Display all
+2. Search by account number
+3. Deposit
+4. Withdraw
+5. Exit
+Enter your choice: 2
+Target accno: 890
+Account not found.
+
+1. Display all
+2. Search by account number
+3. Deposit
+4. Withdraw
+5. Exit
+Enter your choice: 3
+Target accno: 123
+Enter deposit amount: 3000
+Successfully deposited: 3000.0 | New balance: 8000.0
+
+1. Display all
+2. Search by account number
+3. Deposit
+4. Withdraw
+5. Exit
+Enter your choice: 1
+Total accounts: 2
+ACC NO: 123 | NAME: Ram | BALANCE: 8000.0
+ACC NO: 456 | NAME: Ragu | BALANCE: 7000.0
+
+1. Display all
+2. Search by account number
+3. Deposit
+4. Withdraw
+5. Exit
+Enter your choice: 4
+Target accno: 678
+Account not found.
+
+1. Display all
+2. Search by account number
+3. Deposit
+4. Withdraw
+5. Exit
+Enter your choice: 4
+Target accno: 567
+Account not found.
+
+1. Display all
+2. Search by account number
+3. Deposit
+4. Withdraw
+5. Exit
+Enter your choice: 3
+Target accno: 456
+Enter deposit amount: 8000
+Successfully deposited: 8000.0 | New balance: 15000.0
+
+1. Display all
+2. Search by account number
+3. Deposit
+4. Withdraw
+5. Exit
+Enter your choice: 4
+Target accno: 456
+Enter withdraw amount: 17000
+Insufficient balance.
+
+1. Display all
+2. Search by account number
+3. Deposit
+4. Withdraw
+5. Exit
+Enter your choice: 4
+Target accno: 456
+Enter withdraw amount: 14999
+Successfully withdrew: 14999.0 | Remaining balance: 1.0
+
+1. Display all
+2. Search by account number
+3. Deposit
+4. Withdraw
+5. Exit
+Enter your choice: 1
+Total accounts: 2
+ACC NO: 123 | NAME: Ram | BALANCE: 8000.0
+ACC NO: 456 | NAME: Ragu | BALANCE: 1.0
+
+1. Display all
+2. Search by account number
+3. Deposit
+4. Withdraw
+5. Exit
+Enter your choice: 4
+Target accno: 123
+Enter withdraw amount: 8000
+Successfully withdrew: 8000.0 | Remaining balance: 0.0
+
+1. Display all
+2. Search by account number
+3. Deposit
+4. Withdraw
+5. Exit
+Enter your choice: 5
+Exiting system.

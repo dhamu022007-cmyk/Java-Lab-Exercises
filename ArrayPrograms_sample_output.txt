@@ -1,0 +1,88 @@
+-------Array PROGRAMS-------
+1. To find Sum and Average for n numbers
+2. To display Duplicate elements in array
+3. To rotate Matrix into 90 deg
+4. Exit
+
+Enter your choice: 1
+Enter no.of.elements: 5
+Enter 5 elements:
+11
+23
+45
+67
+87
+
+
+----Array Display----
+
+
+
+
+Your Array:[11, 23, 45, 67, 87]
+Sum = 233
+Average = 46.6
+
+-------Array PROGRAMS-------
+1. To find Sum and Average for n numbers
+2. To display Duplicate elements in array
+3. To rotate Matrix into 90 deg
+4. Exit
+
+Enter your choice: 2
+Enter no.of.elements: 5
+Enter array elements:
+1
+2
+3
+2
+4
+Duplicate elements: 2
+
+-------Array PROGRAMS-------
+1. To find Sum and Average for n numbers
+2. To display Duplicate elements in array
+3. To rotate Matrix into 90 deg
+4. Exit
+
+Enter your choice: 2
+Enter no.of.elements: 5
+Enter array elements:
+1
+2
+2
+3
+3
+Duplicate elements: 2 3
+
+-------Array PROGRAMS-------
+1. To find Sum and Average for n numbers
+2. To display Duplicate elements in array
+3. To rotate Matrix into 90 deg
+4. Exit
+
+Enter your choice: 3
+Enter matrix size (N for NxN): 3
+Enter matrix elements row by row:
+1
+2
+3
+4
+5
+6
+7
+8
+9
+Matrix after 90 degree clockwise rotation:
+7 4 1
+8 5 2
+9 6 3
+
+-------Array PROGRAMS-------
+1. To find Sum and Average for n numbers
+2. To display Duplicate elements in array
+3. To rotate Matrix into 90 deg
+4. Exit
+
+Enter your choice: 4
+------EXITING FROM ARRAY PROGRAMS------

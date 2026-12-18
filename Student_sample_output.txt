@@ -1,0 +1,15 @@
+Enter the number of students: 3
+
+--- Student 1 ---
+Enter data (roll,name,status): 101,Ram,Present
+
+--- Student 2 ---
+Enter data (roll,name,status): 102,Dhamu,Absent
+
+--- Student 3 ---
+Enter data (roll,name,status): 103,Ragu,Present
+
+--- FINAL ATTENDANCE DETAILS ---
+Roll: 101 | Name: Ram | Status: Present
+Roll: 102 | Name: Dhamu | Status: Absent
+Roll: 103 | Name: Ragu | Status: Present

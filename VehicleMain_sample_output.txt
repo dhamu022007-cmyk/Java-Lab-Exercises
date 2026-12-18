@@ -1,0 +1,1 @@
+Car average speed is 80 km/hr

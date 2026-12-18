@@ -1,0 +1,28 @@
+=== FINAL PAYSLIPS ===
+
+---------- PAY SLIP ----------
+ID          | M001
+Name        | Ram
+Department  | Management
+Basic Salary| Rs.60000.0
+Net Pay     | Rs.65620.0
+Bonus       | Rs.10000.0
+--------------------------------
+
+---------- PAY SLIP ----------
+ID          | D102
+Name        | Babu
+Department  | Software
+Basic Salary| Rs.30000.0
+Net Pay     | Rs.31680.0
+Bonus       | Rs.10500.0
+--------------------------------
+
+---------- PAY SLIP ----------
+ID          | C205
+Name        | Ravi
+Department  | Management
+Basic Salary| Rs.15000.0
+Net Pay     | Rs.17550.0
+Bonus       | Rs.1200.0
+--------------------------------

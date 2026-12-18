@@ -1,0 +1,19 @@
+--- Expenses ---
+Enter Machineries :
+20000
+Enter RawMaterials :
+30000
+Enter Contigencies :
+24000
+--- Avail Amount ---
+Enter Assets :
+200000
+Enter liablities:
+30000
+Enter sales:
+23456
+--- Industry Financial Report ---
+Total Income (Sales): Rs.23456.0
+Total Expenses: Rs.74000.0
+---------------------------------
+Net Loss Suffered: Rs.50544.0

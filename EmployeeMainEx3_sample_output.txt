@@ -1,0 +1,8 @@
+--- Employee Details ---
+ID: 101, Name: Karan, Dept: CSE, Designation: Faculty, Net Pay: 82500.0
+ID: 0, Name: , Dept: , Designation: , Net Pay: 0.0
+ID: 101, Name: Karan, Dept: CSE, Designation: Faculty, Net Pay: 82500.0
+
+--- Summary ---
+Employee Count = 3
+Payroll = 165000.0

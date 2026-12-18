@@ -1,0 +1,37 @@
+===== Run 1 =====
+Enter the number of complex numbers: 2
+
+Enter details for Complex Number 1:
+Enter Real part: 1
+Enter Imaginary part: 2
+
+Enter details for Complex Number 2:
+Enter Real part: 2
+Enter Imaginary part: 4
+
+============= Entered Complex Numbers =============
+Number 1: 1.00 + 2.00i
+Number 2: 2.00 + 4.00i
+
+============= Operations on First Two Numbers =============
+Addition Result: 3.00 + 6.00i
+Subtraction Result: -1.00 - 2.00i
+
+===== Run 2 =====
+Enter the number of complex numbers: 2
+
+Enter details for Complex Number 1:
+Enter Real part: 4
+Enter Imaginary part: 5
+
+Enter details for Complex Number 2:
+Enter Real part: 7
+Enter Imaginary part: 8
+
+============= Entered Complex Numbers =============
+Number 1: 4.00 + 5.00i
+Number 2: 7.00 + 8.00i
+
+============= Operations on First Two Numbers =============
+Addition Result: 11.00 + 13.00i
+Subtraction Result: -3.00 - 3.00i

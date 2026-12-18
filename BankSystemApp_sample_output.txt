@@ -1,0 +1,17 @@
+--- Savings Account ---
+Enter initial balance: 2000
+Enter deposit amount: 300
+Deposited Rs.300.0 to Savings Account.
+Current Balance: Rs.2300.0
+Enter withdrawal amount: 1000
+Withdrawn Rs.1000.0 from Savings Account.
+Current Balance: Rs.1300.0
+
+--- Current Account ---
+Enter initial balance: 4000
+Enter deposit amount: 4000
+Deposited Rs.4000.0 to Current Account.
+Current Balance: Rs.8000.0
+Enter withdrawal amount: 2000
+Withdrawn Rs.2000.0 from Current Account.
+Current Balance: Rs.6000.0

@@ -1,0 +1,172 @@
+--------DECISION PROGRAMS------
+1.To check the eligiblity age for Marriage
+2.To find Greatest Among three Numbers
+3.EB bill calculation
+4.To check Divisiblity by 5 and 7
+5.Word check
+6.Exit
+1
+Enter the age of Male and Female:
+23
+17
+Only Male is Eligible
+
+--------DECISION PROGRAMS------
+1.To check the eligiblity age for Marriage
+2.To find Greatest Among three Numbers
+3.EB bill calculation
+4.To check Divisiblity by 5 and 7
+5.Word check
+6.Exit
+1
+Enter the age of Male and Female:
+18
+17
+Both are not Eligible
+
+--------DECISION PROGRAMS------
+1.To check the eligiblity age for Marriage
+2.To find Greatest Among three Numbers
+3.EB bill calculation
+4.To check Divisiblity by 5 and 7
+5.Word check
+6.Exit
+1
+Enter the age of Male and Female:
+23
+23
+Both are Eligible
+
+--------DECISION PROGRAMS------
+1.To check the eligiblity age for Marriage
+2.To find Greatest Among three Numbers
+3.EB bill calculation
+4.To check Divisiblity by 5 and 7
+5.Word check
+6.Exit
+2
+Enter three numbers to find the Greatest:
+1
+2
+6
+Greatestn is:6
+
+--------DECISION PROGRAMS------
+1.To check the eligiblity age for Marriage
+2.To find Greatest Among three Numbers
+3.EB bill calculation
+4.To check Divisiblity by 5 and 7
+5.Word check
+6.Exit
+2
+Enter three numbers to find the Greatest:
+3
+56
+1232
+Greatestn is:1232
+
+--------DECISION PROGRAMS------
+1.To check the eligiblity age for Marriage
+2.To find Greatest Among three Numbers
+3.EB bill calculation
+4.To check Divisiblity by 5 and 7
+5.Word check
+6.Exit
+3
+Enter Units:
+99
+Bill:0.0
+
+--------DECISION PROGRAMS------
+1.To check the eligiblity age for Marriage
+2.To find Greatest Among three Numbers
+3.EB bill calculation
+4.To check Divisiblity by 5 and 7
+5.Word check
+6.Exit
+3
+Enter Units:
+105
+Bill:25.0
+
+--------DECISION PROGRAMS------
+1.To check the eligiblity age for Marriage
+2.To find Greatest Among three Numbers
+3.EB bill calculation
+4.To check Divisiblity by 5 and 7
+5.Word check
+6.Exit
+3
+Enter Units:
+245
+Bill:950.0
+
+--------DECISION PROGRAMS------
+1.To check the eligiblity age for Marriage
+2.To find Greatest Among three Numbers
+3.EB bill calculation
+4.To check Divisiblity by 5 and 7
+5.Word check
+6.Exit
+3
+Enter Units:
+450
+Bill:3000.0
+
+--------DECISION PROGRAMS------
+1.To check the eligiblity age for Marriage
+2.To find Greatest Among three Numbers
+3.EB bill calculation
+4.To check Divisiblity by 5 and 7
+5.Word check
+6.Exit
+4
+Enter a number to check it is divisible by 7 and 5:
+30
+No,it is not divisible by both 5 and 7
+
+--------DECISION PROGRAMS------
+1.To check the eligiblity age for Marriage
+2.To find Greatest Among three Numbers
+3.EB bill calculation
+4.To check Divisiblity by 5 and 7
+5.Word check
+6.Exit
+4
+Enter a number to check it is divisible by 7 and 5:
+35
+Yes,it is divisible by both 5 and 7
+
+--------DECISION PROGRAMS------
+1.To check the eligiblity age for Marriage
+2.To find Greatest Among three Numbers
+3.EB bill calculation
+4.To check Divisiblity by 5 and 7
+5.Word check
+6.Exit
+5
+Enter a Word to check whether it is Apple or not:
+guava
+No,it is not apple
+
+--------DECISION PROGRAMS------
+1.To check the eligiblity age for Marriage
+2.To find Greatest Among three Numbers
+3.EB bill calculation
+4.To check Divisiblity by 5 and 7
+5.Word check
+6.Exit
+5
+Enter a Word to check whether it is Apple or not:
+apple
+Yes,it is apple
+
+--------DECISION PROGRAMS------
+1.To check the eligiblity age for Marriage
+2.To find Greatest Among three Numbers
+3.EB bill calculation
+4.To check Divisiblity by 5 and 7
+5.Word check
+6.Exit
+6
+EXITING FROM DECISION

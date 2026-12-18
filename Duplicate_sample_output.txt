@@ -1,0 +1,18 @@
+===== Run 1 =====
+Enter no.of.elements: 5
+Enter array elements:
+1
+2
+3
+2
+3
+Array without duplicates: 1 2 3
+
+===== Run 2 =====
+Enter no.of.elements: 4
+Enter array elements:
+1
+2
+3
+4
+Array without duplicates: 1 2 3 4

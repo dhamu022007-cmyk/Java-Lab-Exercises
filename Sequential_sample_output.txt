@@ -1,0 +1,104 @@
+-------SEQUENTIAL PROGRAMS-------
+
+1.Finding the Area of Square and Rectangle
+ 2.Swaping of Two numbers
+ 3.Minutes ro seconds conversion
+ 4.Displaying Balance after Withdrawl
+ 5.String Concatenation
+6.Exit
+
+1
+Enter Length and Breadth of Rectangle in meters
+23.4
+45.6
+Enter a Side of Square meters
+3.4
+Area of Square:11.559999999999999sq.mts
+Area of Rectangle:1067.04sq.mts
+
+-------SEQUENTIAL PROGRAMS-------
+
+1.Finding the Area of Square and Rectangle
+ 2.Swaping of Two numbers
+ 3.Minutes ro seconds conversion
+ 4.Displaying Balance after Withdrawl
+ 5.String Concatenation
+6.Exit
+
+2
+Enter Two numbers for Swap
+3
+4
+Before Swap A=3,B=4
+After Swap A=4,B=3
+
+-------SEQUENTIAL PROGRAMS-------
+
+1.Finding the Area of Square and Rectangle
+ 2.Swaping of Two numbers
+ 3.Minutes ro seconds conversion
+ 4.Displaying Balance after Withdrawl
+ 5.String Concatenation
+6.Exit
+
+3
+Enter Minutes:
+45
+Minutes in Sec:2700s
+
+-------SEQUENTIAL PROGRAMS-------
+
+1.Finding the Area of Square and Rectangle
+ 2.Swaping of Two numbers
+ 3.Minutes ro seconds conversion
+ 4.Displaying Balance after Withdrawl
+ 5.String Concatenation
+6.Exit
+
+3
+Enter Minutes:
+1
+Minutes in Sec:60s
+
+-------SEQUENTIAL PROGRAMS-------
+
+1.Finding the Area of Square and Rectangle
+ 2.Swaping of Two numbers
+ 3.Minutes ro seconds conversion
+ 4.Displaying Balance after Withdrawl
+ 5.String Concatenation
+6.Exit
+
+4
+Enter the Current Balance:Rs.
+4000
+Enter the amount to be withdraw which must be lower than balance:Rs.
+2000
+Balance after withdraw:Rs. 2000.0
+
+-------SEQUENTIAL PROGRAMS-------
+
+1.Finding the Area of Square and Rectangle
+ 2.Swaping of Two numbers
+ 3.Minutes ro seconds conversion
+ 4.Displaying Balance after Withdrawl
+ 5.String Concatenation
+6.Exit
+
+5
+Enter two strings:
+Welcome
+Goodmorning
+After Concatenation:WelcomeGoodmorning
+
+-------SEQUENTIAL PROGRAMS-------
+
+1.Finding the Area of Square and Rectangle
+ 2.Swaping of Two numbers
+ 3.Minutes ro seconds conversion
+ 4.Displaying Balance after Withdrawl
+ 5.String Concatenation
+6.Exit
+
+6
+EXITING FROM SEQUENTIAL

@@ -1,0 +1,25 @@
+--- Food Order Receipts ---
+Order 1 - Enter Base Price:
+300
+Order 1 (Base Price Only): Rs.300.0
+Order 2 - Enter Base Price:
+200
+Order 2 - Enter Quantity:
+4
+Order 2 (Price & Quantity): Rs.800.0
+Order 3 - Enter Base Price:
+500
+Order 3 - Enter Quantity:
+3
+Order 3 - Enter Delivery Charge:
+40
+Order 3 (With Delivery Charge): Rs.1540.0
+Order 4 - Enter Base Price:
+100
+Order 4 - Enter Quantity:
+6
+Order 4 - Enter Delivery Charge:
+30
+Order 4 - Enter Discount:
+15
+Order 4 (With Delivery &  Discount): Rs.540.0

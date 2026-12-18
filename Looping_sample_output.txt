@@ -1,0 +1,118 @@
+-----LOOPING PROGRAMS-----
+1.Factorial
+2.Sum of digits
+3.Palindrome
+4.Patter 1
+5.Pattern 2
+6.Exit
+1
+----Factorial----
+Enter a number for which factorial to be calculated:
+5
+Factorial of 5=120
+
+-----LOOPING PROGRAMS-----
+1.Factorial
+2.Sum of digits
+3.Palindrome
+4.Patter 1
+5.Pattern 2
+6.Exit
+1
+----Factorial----
+Enter a number for which factorial to be calculated:
+6
+Factorial of 6=720
+
+-----LOOPING PROGRAMS-----
+1.Factorial
+2.Sum of digits
+3.Palindrome
+4.Patter 1
+5.Pattern 2
+6.Exit
+2
+----Sum of Digits----
+Enter a number for which digits to be calculated:
+3456
+Sum of digits of 3456=18
+
+-----LOOPING PROGRAMS-----
+1.Factorial
+2.Sum of digits
+3.Palindrome
+4.Patter 1
+5.Pattern 2
+6.Exit
+2
+----Sum of Digits----
+Enter a number for which digits to be calculated:
+342
+Sum of digits of 342=9
+
+-----LOOPING PROGRAMS-----
+1.Factorial
+2.Sum of digits
+3.Palindrome
+4.Patter 1
+5.Pattern 2
+6.Exit
+3
+----Palindrome Check----
+Enter a number for which palindrome to be checked:
+121
+121 is Palindrome
+
+-----LOOPING PROGRAMS-----
+1.Factorial
+2.Sum of digits
+3.Palindrome
+4.Patter 1
+5.Pattern 2
+6.Exit
+3
+----Palindrome Check----
+Enter a number for which palindrome to be checked:
+234
+234 is Not Palindrome
+
+-----LOOPING PROGRAMS-----
+1.Factorial
+2.Sum of digits
+3.Palindrome
+4.Patter 1
+5.Pattern 2
+6.Exit
+4
+----Pattern 1----
+Enter number of rows:
+4
+1
+12
+123
+1234
+
+-----LOOPING PROGRAMS-----
+1.Factorial
+2.Sum of digits
+3.Palindrome
+4.Patter 1
+5.Pattern 2
+6.Exit
+5
+----Pattern 2----
+Enter number of rows:
+3
+123
+12
+1
+
+-----LOOPING PROGRAMS-----
+1.Factorial
+2.Sum of digits
+3.Palindrome
+4.Patter 1
+5.Pattern 2
+6.Exit
+6
+EXITING FROM Looping

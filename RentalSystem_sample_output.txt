@@ -1,0 +1,4 @@
+--- Vehicle Rent ---
+Car Rental Amount for 5 days: Rs.10000.0
+Bike Rental Amount for 3 days: Rs.1500.0
+Truck Rental Amount for 2 days: Rs.10000.0

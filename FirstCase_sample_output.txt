@@ -1,0 +1,2 @@
+Enter a line of text: hello everyone good morning
+Result: Hello Everyone Good Morning

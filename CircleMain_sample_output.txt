@@ -1,0 +1,13 @@
+===== Run 1 =====
+Enter Radius to calculate Area and Perimeter:
+4
+
+Perimeter: 25.13
+Area: 50.27
+
+===== Run 2 =====
+Enter Radius to calculate Area and Perimeter:
+2
+
+Perimeter: 12.57
+Area: 12.57

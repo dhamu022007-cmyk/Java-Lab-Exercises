@@ -1,0 +1,53 @@
+------- String PROGRAMS -------
+1. Find longest palindrome substring
+2. Sort strings in alphabetical order
+3. Reverse words longer than 3 letters
+4. Exit
+Enter choice: 1
+Enter a string: hellobanana
+Longest Palindrome: anana
+
+------- String PROGRAMS -------
+1. Find longest palindrome substring
+2. Sort strings in alphabetical order
+3. Reverse words longer than 3 letters
+4. Exit
+Enter choice: 1
+Enter a string: heleoy
+Longest Palindrome: ele
+
+------- String PROGRAMS -------
+1. Find longest palindrome substring
+2. Sort strings in alphabetical order
+3. Reverse words longer than 3 letters
+4. Exit
+Enter choice: 2
+How many strings? 4
+Enter the strings:
+Zebra
+fig
+run
+dam
+
+Sorted Strings:
+dam
+fig
+run
+Zebra
+
+------- String PROGRAMS -------
+1. Find longest palindrome substring
+2. Sort strings in alphabetical order
+3. Reverse words longer than 3 letters
+4. Exit
+Enter choice: 3
+Enter a sentence: hi iam dhamu how are you good morning
+Result: hi iam umahd how are you doog gninrom
+
+------- String PROGRAMS -------
+1. Find longest palindrome substring
+2. Sort strings in alphabetical order
+3. Reverse words longer than 3 letters
+4. Exit
+Enter choice: 4
+EXITING...

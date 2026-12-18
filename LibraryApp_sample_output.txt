@@ -1,0 +1,37 @@
+Enter Book Details:
+ID: 101
+Title: Flowers
+Author: Ram
+Days Late: 5
+
+Enter Magazine Details:
+ID: 102
+Title: Tamil
+Author/Publisher: Balu
+Days Late: 15
+
+Enter DVD Details:
+ID: 103
+Title: History
+Director/Creator: George
+Days Late: 45
+
+--- Library Item Receipts ---
+
+[Book]
+Item ID : 101
+Title   : Flowers
+Author  : Ram
+Fine Amount: Rs.10.0
+
+[Magazine]
+Item ID : 102
+Title   : Tamil
+Author  : Balu
+Fine Amount: Rs.75.0
+
+[DVD]
+Item ID : 103
+Title   : History
+Author  : George
+Fine Amount: Rs.450.0

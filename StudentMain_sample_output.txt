@@ -1,0 +1,29 @@
+Enter the number of students: 2
+
+Enter details for Student 1:
+Enter Roll Number: 101
+Enter Name: Ram
+Enter Marks for Subject 1: 7
+Enter Marks for Subject 2: 78
+Enter Marks for Subject 3: 90
+
+Enter details for Student 2:
+Enter Roll Number: 102
+Enter Name: Ragu
+Enter Marks for Subject 1: 45
+Enter Marks for Subject 2: 56
+Enter Marks for Subject 3: 67
+
+============= Student Records =============
+Roll No: 101
+Name: Ram
+Total Marks: 175
+Average Mark: 58.33
+Grade: C
+---------------------------------------
+Roll No: 102
+Name: Ragu
+Total Marks: 168
+Average Mark: 56.00
+Grade: C
+---------------------------------------

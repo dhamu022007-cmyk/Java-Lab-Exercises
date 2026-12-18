@@ -1,0 +1,25 @@
+--- Cab Fare Receipts ---
+Ride 1 - Enter Distance (km):
+85
+Ride 1 (Base Fare Only): Rs.42500.0
+Ride 2 - Enter Distance (km):
+60
+Ride 2 - Enter Rate per Km:
+15
+Ride 2 (Distance & Rate): Rs.900.0
+Ride 3 - Enter Distance (km):
+30
+Ride 3 - Enter Rate per Km:
+15
+Ride 3 - Enter Waiting Charge:
+20
+Ride 3 (With Waiting Charge): Rs.470.0
+Ride 4 - Enter Distance (km):
+80
+Ride 4 - Enter Rate per Km:
+20
+Ride 4 - Enter Waiting Charge:
+30
+Ride 4 - Enter Discount (Rs):
+15
+Ride 4 (With Waiting Charge & Discount): Rs.1615.0
